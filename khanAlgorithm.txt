@@ -1,1 +1,3 @@
 https://www.geeksforgeeks.org/dsa/topological-sorting-indegree-based-solution/
+
+https://tartanllama.xyz/posts/accumulate-vs-reduce/
